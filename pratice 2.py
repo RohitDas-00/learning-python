@@ -1,0 +1,2 @@
+this_is_my_pythin_variable=23
+print(this_is_my_pythin_variable)
